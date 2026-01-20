@@ -82,7 +82,6 @@
   transition: background-color 0.2s ease-in-out;
 }
 
-
 .login-btn:hover {
   background-color: #2563eb;
 }

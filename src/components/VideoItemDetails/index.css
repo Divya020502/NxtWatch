@@ -88,11 +88,9 @@
   cursor: pointer;
 }
 
-
 .action-btn.active {
   color: #2563eb;
 }
-
 
 .action-btn:focus {
   outline: none;
