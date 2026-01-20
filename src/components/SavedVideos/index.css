@@ -1,0 +1,144 @@
+.saved-content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.saved-banner {
+  display: flex;
+  align-items: center;
+  background-color: #cccccc;
+  padding: 15px 20px;
+}
+
+.saved-banner-dark {
+  background-color: #181818;
+}
+
+.saved-banner-icon {
+  font-size: 60px;
+  color: #ff0000;
+  margin-right: 15px;
+  border-radius: 50%;
+  background-color: #e2e8f0;
+  padding: 10px;
+}
+
+.saved-banner-text {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.saved-videos-list {
+  background-color: #ebebeb;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  list-style-type: none;
+  padding: 10px;
+  margin: 0;
+  justify-content: flex-start;
+}
+
+.saved-video-card {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.saved-dark .saved-video-card {
+  background-color: #212121;
+}
+
+.saved-video-card:hover {
+  transform: translateY(-4px);
+}
+
+.saved-video-thumbnail {
+  width: 300px;
+  height: 180px;
+  object-fit: cover;
+}
+
+.saved-video-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.saved-video-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+  color: inherit;
+}
+
+.saved-video-channel {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0 0 4px 0;
+}
+
+.saved-dark .saved-video-channel {
+  color: #94a3b8;
+}
+
+.saved-video-meta {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+/* No saved videos */
+.no-saved-videos-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 100px;
+  text-align: center;
+}
+
+.no-saved-videos-container img {
+  width: 300px;
+  height: auto;
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+/* Dark/Light theme filters */
+.saved-dark .no-saved-videos-container img {
+  filter: brightness(0.9);
+}
+
+.saved-light .no-saved-videos-container img {
+  filter: brightness(1);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .saved-video-card {
+    flex: 1 1 calc(33.33% - 20px);
+  }
+}
+
+@media (max-width: 768px) {
+  .main-container {
+    flex-direction: column;
+  }
+
+  .saved-video-card {
+    flex: 1 1 calc(50% - 15px);
+  }
+}
+
+@media (max-width: 480px) {
+  .saved-video-card {
+    flex: 1 1 100%;
+  }
+
+  .no-saved-videos-container img {
+    width: 220px;
+  }
+}

@@ -1,0 +1,150 @@
+.trending {
+  background-color: #f9f9f9;
+  min-height: 100vh;
+  color: #000000;
+  font-family: 'Roboto', sans-serif;
+}
+
+.trending-light,
+.trending-dark {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.trending-light {
+  background-color: #f9f9f9;
+  color: #1e293b;
+}
+
+.trending-dark {
+  background-color: #0f0f0f;
+  color: #ffffff;
+}
+
+.main-container {
+  display: flex;
+  flex-grow: 1;
+  min-height: 90vh;
+}
+
+.trending-content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.trending-banner {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #cccccc;
+}
+
+.trending-banner-dark {
+  background-color: #181818;
+}
+
+.trending-banner-icon {
+  font-size: 28px;
+  color: #ff0000;
+  margin-right: 15px;
+  border-radius: 50%;
+  background-color: #e2e8f0;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.trending-banner-text {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.trending-videos-list {
+  background-color: #ebebeb;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  list-style-type: none;
+  padding: 10px;
+  margin: 0;
+  justify-content: flex-start;
+}
+
+.trending-video-card {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.trending-dark .trending-video-card {
+  background-color: #212121;
+}
+
+.trending-video-card:hover {
+  transform: translateY(-4px);
+}
+
+.trending-video-thumbnail {
+  width: 300px;
+  height: 180px;
+  object-fit: cover;
+}
+
+.trending-video-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.trending-video-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+  color: inherit;
+}
+
+.trending-video-channel {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0 0 4px 0;
+}
+
+.trending-dark .trending-video-channel {
+  color: #94a3b8;
+}
+
+.trending-video-meta {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .main-container {
+    flex-direction: column;
+  }
+
+  .trending-video-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .trending-video-thumbnail {
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .content {
+    padding: 10px;
+  }
+}

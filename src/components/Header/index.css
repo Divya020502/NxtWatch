@@ -1,0 +1,224 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 10px 20px;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #d7dfe9;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-light {
+  background-color: #ffffff;
+  border-color: #d7dfe9;
+}
+
+.header-dark {
+  background-color: #212121;
+  border-color: #383838;
+  color: #ffffff;
+}
+
+.header-desktop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.website-logo {
+  height: 35px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.theme-btn,
+.logout-btn,
+.hamburger-btn,
+.logout-mobile-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  outline: none;
+}
+
+.profile-img {
+  height: 30px;
+  border-radius: 50%;
+}
+
+.logout-btn {
+  padding: 6px 14px;
+  border: 1px solid #3b82f6;
+  border-radius: 4px;
+  color: #3b82f6;
+  font-weight: 500;
+  cursor: pointer;
+  background-color: transparent;
+}
+
+.logout-btn:hover {
+  background-color: #3b82f6;
+  color: #ffffff;
+}
+
+.header-mobile {
+  display: none;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.header-icons {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.mobile-logo {
+  height: 30px;
+}
+
+.sidebar-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  z-index: 200;
+  transition: all 0.3s ease-in-out;
+}
+
+.sidebar-light {
+  background-color: #ffffff;
+  color: #212121;
+}
+
+.sidebar-dark {
+  background-color: #181818;
+  color: #ffffff;
+}
+
+.sidebar-popup-header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.close-popup-icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.sidebar-popup-list {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+}
+
+.sidebar-popup-list li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.sidebar-popup-list li a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.sidebar-popup-list li a:hover {
+  color: #ff0b37;
+}
+
+.sidebar-icon {
+  vertical-align: middle;
+}
+
+.logout-popup {
+  border-radius: 8px !important;
+  padding: 20px !important;
+  width: 90% !important;
+  max-width: 400px !important;
+  text-align: center !important;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2) !important;
+  z-index: 300 !important;
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+.header-dark .logout-popup {
+  background-color: #212121 !important;
+  color: #ffffff !important;
+}
+
+.logout-popup .logout-text {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.logout-buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 16px;
+}
+
+.logout-buttons .cancel-btn {
+  border: 1px solid #64748b;
+  background-color: transparent;
+  color: #64748b;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.logout-buttons .confirm-btn {
+  background-color: #3b82f6;
+  color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.logout-buttons .confirm-btn:hover {
+  background-color: #2563eb;
+}
+
+@media screen and (max-width: 576px) {
+  .header-desktop {
+    display: none;
+  }
+
+  .header-mobile {
+    display: flex;
+  }
+
+  .sidebar-popup {
+    align-items: center;
+    justify-content: center;
+  }
+
+  .sidebar-popup-list li {
+    font-size: 20px;
+  }
+}

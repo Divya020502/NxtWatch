@@ -1,0 +1,208 @@
+/* Main layout */
+.main-container {
+  display: flex;
+  flex-grow: 1;
+  min-height: 90vh;
+}
+
+.content {
+  flex-grow: 1;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.content-light {
+  background-color: #ebebeb;
+}
+
+.content-dark {
+  background-color: #181818;
+}
+
+/* Video wrapper */
+.video-wrapper {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+/* Player */
+.video-player-container {
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+}
+
+/* Title & stats */
+.video-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 25px;
+  margin-bottom: 8px;
+  text-align: left;
+  color: #1e293b; /* light theme */
+}
+
+.video-dark .video-title {
+  color: #cbd5e1; /* dark theme */
+}
+
+.video-meta {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.video-stats {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.video-dark .video-stats {
+  color: #cbd5e1;
+}
+
+/* Actions (Like/Dislike/Save) */
+.actions {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.action-btn {
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: none;
+  background: none;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+
+.action-btn.active {
+  color: #2563eb;
+}
+
+
+.action-btn:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+/* Divider */
+.divider {
+  width: 100%;
+  border: none;
+  border-top: 1px solid #cbd5e1;
+  margin: 20px 0;
+}
+
+.video-dark .divider {
+  border-top: 1px solid #475569;
+}
+
+/* Channel info */
+.channel-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  text-align: left;
+}
+
+.channel-logo {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  margin-top: 14px;
+}
+
+.channel-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.channel-name {
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 1;
+  color: #1e293b;
+}
+
+.video-dark .channel-name {
+  color: #cbd5e1;
+}
+
+.subscribers {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.description-desktop {
+  font-size: 14px;
+  color: #475569;
+}
+
+.video-dark .description-desktop {
+  color: #cbd5e1;
+}
+
+.description-mobile {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 575px) {
+  .main-container {
+    flex-direction: column;
+  }
+
+  .content {
+    padding: 0;
+  }
+
+  .video-title {
+    padding: 10px;
+    font-size: 20px;
+  }
+
+  .video-player-container {
+    height: 300px;
+  }
+
+  .video-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+  }
+
+  .actions {
+    margin-top: 10px;
+    align-self: flex-start;
+  }
+
+  .description-desktop {
+    display: none;
+  }
+
+  .description-mobile {
+    display: block;
+    padding: 10px;
+    font-size: 14px;
+    color: #475569;
+  }
+
+  .video-dark .description-mobile {
+    color: #cbd5e1;
+  }
+}

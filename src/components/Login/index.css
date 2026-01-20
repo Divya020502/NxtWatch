@@ -1,0 +1,94 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f9f9f9;
+}
+
+.login-container-dark {
+  background-color: #181818;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  border-radius: 8px;
+  background-color: #ffffff;
+  width: 350px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.login-form-dark {
+  background-color: #212121;
+}
+
+.login-logo {
+  height: 50px;
+  margin-bottom: 30px;
+}
+
+.input-container {
+  margin-bottom: 15px;
+}
+
+.input-label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 5px;
+  color: #475569;
+}
+
+.login-form-dark .input-label {
+  color: #cbd5e1;
+}
+
+.username-input,
+.password-input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+}
+
+.login-form-dark .username-input,
+.login-form-dark .password-input {
+  border: 1px solid #475569;
+  background-color: #212121;
+  color: #cbd5e1;
+}
+
+.show-password-container {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 20px;
+  color: #475569;
+}
+
+.login-form-dark .show-password-container {
+  color: #cbd5e1;
+}
+
+.login-button {
+  color: #ffffff;
+  background-color: #3b82f6;
+  border: none;
+  border-radius: 4px;
+  padding: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+
+.login-btn:hover {
+  background-color: #2563eb;
+}
+
+.error-msg {
+  color: #ff0000;
+  font-size: 12px;
+  margin-top: 10px;
+}
