@@ -44,7 +44,8 @@ and a clean user interface.
    `npm start`
 
 ## 🌐 Live Demo
-(Add deployment link here)
+https://dhanadivya.ccbp.tech
+
 
 ## 📌 Note
 This project was developed as part of the NxtWave React curriculum to gain 
